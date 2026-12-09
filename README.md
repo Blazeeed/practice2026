@@ -7,6 +7,6 @@
 | --- | --- |
 | 1 | [«МОЯ СТРАНА — МОЯ ОТВЕТСТВЕННОСТЬ»](portfolio/01-proekt.pdf) |
 | 2 | [«Гибкое оценивание в СПО». Инфографика](portfolio/02-infografika.png) |
-| 3 | [Матрица самоанализа и рефлексия](portfolio/04-refleksiya.pdf) |
+| 3 | [Матрица самоанализа и рефлексия](portfolio/03-refleksiya.pdf) |
 | 4 | [Аудит](portfolio/Audit_Makhov.pdf) |
 | 5 | [ИИ агент Chat GPT](portfolio/Audit_Makhov.pdf) |
