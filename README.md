@@ -9,4 +9,4 @@
 | 2 | [«Гибкое оценивание в СПО». Инфографика](portfolio/02-infografika.png) |
 | 3 | [Матрица самоанализа и рефлексия](portfolio/03-refleksiya.pdf) |
 | 4 | [Аудит](portfolio/Audit_Makhov.pdf) |
-| 5 | [ИИ агент Chat GPT](portfolio/Audit_Makhov.pdf) |
+| 5 | [ИИ агент Chat GPT](portfolio/GPT AGENT) |
